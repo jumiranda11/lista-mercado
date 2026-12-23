@@ -72,22 +72,22 @@ const CREDITOS = [
   "https://world.openfoodfacts.org/product/7896504305061"
  ],
  [
-  "Integral",
+  "Leite UHT Integral",
   "Open Food Facts",
   "CC BY-SA 3.0",
-  "https://world.openfoodfacts.org/product/7891000066560"
- ],
- [
-  "Leite Integral",
-  "Open Food Facts",
-  "CC BY-SA 3.0",
-  "https://world.openfoodfacts.org/product/7896504305078"
+  "https://world.openfoodfacts.org/product/7896079500151"
  ],
  [
   "Leite UHT integral",
   "Open Food Facts",
   "CC BY-SA 3.0",
   "https://world.openfoodfacts.org/product/7896275970611"
+ ],
+ [
+  "Leite UHT integral",
+  "Open Food Facts",
+  "CC BY-SA 3.0",
+  "https://world.openfoodfacts.org/product/7891097018251"
  ],
  [
   "Farinha De Mandioca Torrada",

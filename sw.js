@@ -1,6 +1,6 @@
 // Guarda a página e as fotos para funcionar sem sinal dentro do mercado.
 importScripts('itens.js');
-const C = 'mercado-v1';
+const C = 'mercado-v2';
 const ARQ = ['./', 'itens.js', 'creditos.js', ...SETORES.flatMap(s => s.itens.flatMap(i => i.fotos.map(f => `fotos/${f}.webp`)))];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(ARQ)).then(() => skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(clients.claim()));
